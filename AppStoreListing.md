@@ -60,7 +60,7 @@ Talk Native uses Apple Intelligence for Chat and Check, so those features need a
 SUBSCRIPTION
 Try everything free for 7 days. After the trial, Talk Native Plus is $12.99 a year (or the local equivalent) and unlocks every feature on iPhone, iPad, Mac and Apple Watch. Payment is charged to your Apple Account when you confirm. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel it in your Apple Account settings, or from Settings in the app.
 
-Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Terms of Use: https://japjit.github.io/TalkNative-Marketing/terms.html
 Privacy Policy: https://japjit.github.io/TalkNative-Marketing/privacy.html
 
 ## Subscription (App Store Connect)
@@ -83,7 +83,7 @@ StoreKit, so none of this is in code except the product ID.
 Also:
 - **Privacy Policy URL**: `Marketing/privacy.html` is published from the public japjit/TalkNative-Marketing repo (GitHub Pages); enter its URL in App Information. The app links to
   `Subscription.privacyURL` (`https://japjit.github.io/TalkNative-Marketing/privacy.html`); change that constant if you host it elsewhere.
-- **License agreement**: keep Apple's standard EULA; the description links to it as the Terms of Use.
+- **License agreement**: keep Apple's standard EULA. The description links to `terms.html` (published from TalkNative-Marketing) as the Terms of Use: it applies Apple's EULA and adds no reverse engineering, no scraping and no automated use. The app's paywall still links to Apple's EULA (`Subscription.termsURL`).
 - **Review screenshot** for the subscription: the paywall (run from Xcode, which uses `TalkNative.storekit`).
 - **First submission**: add the subscription to the app version under In-App Purchases and Subscriptions, so it's reviewed with it.
 - **Review notes**: "Talk Native is free to try for 7 days through the yearly subscription's introductory offer.
