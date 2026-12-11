@@ -1,0 +1,24 @@
+[
+  {
+    "time": "9:31",
+    "spoken": "Hier, j'ai allé au marché avec mon frère.",
+    "result": "Hier, je suis allé au marché avec mon frère.",
+    "kind": "corrected",
+    "note": "Aller takes être in the passé composé: je suis allé, not j'ai allé."
+  },
+  {
+    "time": "9:34",
+    "spoken": "Je voudrais un croissant and a coffee, s'il vous plaît.",
+    "result": "Je voudrais un croissant et un café, s'il vous plaît.",
+    "informal": "Un croissant et un café, s'il te plaît.",
+    "kind": "mixed"
+  },
+  {
+    "time": "9:38",
+    "spoken": "Could we get the check, please?",
+    "result": "Pourriez-vous nous apporter l'addition, s'il vous plaît ?",
+    "informal": "Tu peux nous apporter l'addition, s'il te plaît ?",
+    "slang": "L'addition, s'te plaît !",
+    "kind": "translated"
+  }
+]

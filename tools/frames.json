@@ -1,0 +1,108 @@
+[
+ {
+  "name": "01-talk",
+  "shot": "talk",
+  "color": [
+   "#1f8bff",
+   "#0a5fd1"
+  ],
+  "title": "Talk French out loud",
+  "sub": "A live conversation partner that translates, corrects and teaches as you go."
+ },
+ {
+  "name": "02-check",
+  "shot": "check",
+  "color": [
+   "#c94be0",
+   "#8e24b5"
+  ],
+  "title": "Say it right",
+  "sub": "Speak or type in either language. Get formal, informal and slang versions."
+ },
+ {
+  "name": "03-fill",
+  "shot": "fill",
+  "color": [
+   "#ff9a3d",
+   "#e8710f"
+  ],
+  "title": "Nail every verb",
+  "sub": "Fill-in-the-blank cards for 500+ French verbs, graded instantly."
+ },
+ {
+  "name": "04-flip",
+  "shot": "flip",
+  "color": [
+   "#1fc7c9",
+   "#0a979f"
+  ],
+  "title": "Review, no typing",
+  "sub": "Flip, check yourself, and missed cards come back."
+ },
+ {
+  "name": "05-vocabulary",
+  "shot": "vocabulary",
+  "color": [
+   "#6d63ff",
+   "#4136c4"
+  ],
+  "title": "Build your word list",
+  "sub": "Look up words and save them. They sort into topics for you."
+ },
+ {
+  "name": "06-camera",
+  "shot": "camera",
+  "color": [
+   "#ff4f74",
+   "#d81b4a"
+  ],
+  "mac": false,
+  "title": "Read any sign",
+  "sub": "Point your camera at French text and see it in English."
+ },
+ {
+  "name": "07-verbs",
+  "shot": "flip-setup",
+  "color": [
+   "#2a7f86",
+   "#12515a"
+  ],
+  "title": "Pick your verbs",
+  "sub": "Choose from 500+ verbs by level, A1 to B2, or by ending."
+ },
+ {
+  "name": "08-home",
+  "shot": "home",
+  "color": [
+   "#1c5c63",
+   "#0d3338"
+  ],
+  "ipad": false,
+  "title": "Six ways to practice",
+  "sub": "Chat, Check, Quiz, Flip, Vocabulary and Camera."
+ },
+ {
+  "name": "09-widgets",
+  "shot": "widgets",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ],
+  "ipad": false,
+  "mac": false,
+  "title": "A word at a glance",
+  "sub": "Word of the moment on your Home Screen. Tap it and the next one is ready."
+ },
+ {
+  "name": "09-word-of-the-moment",
+  "shot": "word",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ],
+  "iphone": false,
+  "ipad": false,
+  "title": "A new word whenever you look",
+  "sub": "Add the Word of the moment widget. Click it for sentences, pictures and saving."
+ }
+]

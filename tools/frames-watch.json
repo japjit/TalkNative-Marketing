@@ -1,0 +1,42 @@
+[
+ {
+  "name": "01-lookup",
+  "shot": "results",
+  "title": "Look it up on your wrist",
+  "sub": "Speak, scribble or type.",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ]
+ },
+ {
+  "name": "02-word",
+  "shot": "word",
+  "title": "Hear how it sounds",
+  "sub": "Meaning, level and a tap to listen.",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ]
+ },
+ {
+  "name": "03-sentences",
+  "shot": "sentences",
+  "title": "See it in sentences",
+  "sub": "Real examples in every tense.",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ]
+ },
+ {
+  "name": "04-today",
+  "shot": "lookup",
+  "title": "A new word at your level",
+  "sub": "Open it and the next one is ready.",
+  "color": [
+   "#0b5c6c",
+   "#02313d"
+  ]
+ }
+]
