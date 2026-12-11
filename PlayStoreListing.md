@@ -55,7 +55,7 @@ Chat and Check use Gemini Nano, Google's on-device AI, so they need a phone that
 SUBSCRIPTION
 Try everything free for 7 days. After the trial, Talk Native Plus is $12.99 a year (or the local equivalent) and unlocks every feature. Google Play charges your account when the trial ends. The subscription renews automatically each year until you cancel; cancel anytime in Google Play at least a day before the trial or year ends, and you won't be charged again.
 
-Privacy Policy: https://japjit.github.io/TalkNative/privacy.html
+Privacy Policy: https://japjit.github.io/TalkNative-Marketing/privacy.html
 
 ## Subscription (Play Console)
 
